@@ -8,14 +8,16 @@ Compare each proposed purchase with clothing, jewelry and cosmetics you already 
 
 ## Run locally
 
-Use a clean Python 3.12 environment. For a quick demo with three example records, run these commands from the repository root before the first launch. No API key is required.
+Use a clean Python 3.12 environment. For the 150-item demo, run these commands from the root of a fresh clone before the first launch. No API key is required.
 
     python3.12 -m venv .venv
     .venv/bin/python -m pip install .
-    .venv/bin/python demo_data.py
+    cp -R sample_data data
     .venv/bin/python run.py
 
-The small demo shows an exact lipstick match, a tight blazer and a new pair of earrings. For the full course dataset instead, skip demo_data.py and restore the fixtures below in a separate fresh clone before launch. The private course files are excluded from this package.
+The three CSVs provide 50 items each for clothing, jewelry and cosmetics. To try the two sanitized receipts, choose **Upload → Purchase bill** and select each text file in [sample_data/bills](sample_data/bills). Review and import the five items on each bill for a total of 160. If you already have a personal inventory, use a separate clone to avoid mixing datasets.
+
+For a smaller example, run `.venv/bin/python demo_data.py` instead of the copy command in a fresh clone.
 
 The first use downloads Chroma’s all-MiniLM-L6-v2 model into its local cache. The tokenizers pin keeps Chroma’s ONNX tokenizer compatible. One local server opens Inventory Manager and LookGreat in separate browser tabs. Stop the launcher with Ctrl+C before starting a second instance against the same database.
 
@@ -67,7 +69,7 @@ The full test suite and benchmark require the course fixtures. The evaluation cr
 
 ## Local files
 
-The inventory screenshot shows the 150-item course dataset. The public demo uses three example items. To restore the private fixtures after cloning, copy the following files into these folders.
+The [sample data](sample_data) contains anonymized inventory and two sanitized bills. The golden evaluation cart is separate and is required only for the full test suite and benchmark. Keep personal data and local changes in the ignored `data/` folder.
 
 | Folder | Contents |
 | --- | --- |

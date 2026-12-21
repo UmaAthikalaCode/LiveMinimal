@@ -1,0 +1,45 @@
+ORDER CONFIRMATION - STORE2
+ITEMS IN THIS SHIPMENT:
+
+[Item 1]
+Product: Hollywood Flawless Filter
+Brand: Brand1
+Category: Cosmetics
+Shade/Color: 4 Medium
+Price: $49.00
+Notes: Dewy complexion booster for evening events
+
+[Item 2]
+Product: Layered Necklace
+Brand: Brand2
+Category: Jewelry
+Color/Finish: 14k Gold Plated
+Fit: n/a
+Price: $75.00
+Notes: Double-strand everyday gold necklace
+
+[Item 3]
+Product: The Box-Cut Tee
+Brand: Brand3
+Category: Clothing
+Color: Heather Gray
+Fit: Fits well
+Price: $30.00
+Notes: Organic cotton boxy t-shirt
+
+[Item 4]
+Product: Studded Chain Bracelet
+Brand: Brand4
+Category: Jewelry
+Color/Finish: Sterling Silver
+Fit: Loose
+Price: $85.00
+Notes: Needs a smaller clasp or safety chain
+
+[Item 5]
+Product: Cheek Pop Blush - Ginger Pop
+Brand: Brand5
+Category: Cosmetics
+Shade/Color: Warm Coral
+Price: $29.00
+Notes: Baked powder blush, natural finish

@@ -1,0 +1,22 @@
+STORE1
+ITEM                                         PRICE
+
+1. Linen Blend Button Shirt                 $64.50
+Category: Clothing
+Color: Oatmeal | Size: M | Fit: Relaxed
+
+2. Bold Herringbone Bracelet                $88.00
+Category: Jewelry
+Material: 18k Gold Vermeil | Fit: Fits well
+
+3. Afterglow Lip Balm - Laguna              $28.00
+Category: Cosmetics
+Shade: Sheer Bronze | Size: Full
+
+4. Wedgie Straight Jeans                    $79.99
+Category: Clothing
+Color: Light Indigo | Size: 28 | Fit: Tight
+
+5. Positive Light Highlighter               $25.00
+Category: Cosmetics
+Shade: Enlighten (Champagne)
